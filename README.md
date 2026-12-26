@@ -8,10 +8,15 @@ Try it in the browser, and install it on the FM-1 from Chrome or Edge: <https://
 
 The keyboard is four color zones, matching the four columns on the screen. HOME always goes back.
 
+The first time it starts, nine short lessons show how it works by letting you do it (HOME skips them). SEL on the home
+screen opens HOW TO: START (those lessons), GAMES (a guide to each game), MUSIC (a beat, a bass line and your first loop,
+key by key) and TIPS.
+
 - **Copy**: a riff that grows by one note each round. Play it back.
 - **Beat**: hear a drum beat once, four clicks, then play it back in time.
 - **Duel**: one player makes a riff of up to 8 notes, the other copies it, then they swap.
-- **Jam**: play over the band. KNOB 3 changes the sound, PLAY turns the band on or off.
+- **Jam**: play over the band. KNOB 3 changes the sound (bass, clav, brass, wah, drums), PLAY turns the band on or off,
+  REC records into a two-bar loop, on top of what is there, SEL erases it. The loop is gone when you leave Jam.
 
 On the home screen KNOB 1 sets the level, KNOB 2 the speed, and EDIT starts the timing setup (tap along with the
 clicks). After a round: ME plays back your answer, SONG the original, BOTH the two together.
